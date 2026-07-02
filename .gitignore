@@ -1,0 +1,7 @@
+*.pt
+*.dat
+*.weights
+__pycache__/
+*.pyc
+temp_webcam.jpg
+.env
